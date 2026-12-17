@@ -104,8 +104,11 @@ Fourth, it's pretty lightweight at scale since it's written in Rust and supports
 
 Problem Statement - Assignment 3
 
-Project link:
+Project GitHub link:
 https://github.com/Aditya-sharma112245/Research-Mind-multi-agent-researcher-project
+
+Live deployed app:
+https://research-mind-multi-agent-researcher-project-7jptbsggbzrwcuaqc.streamlit.app/
 
 Why it was hard (3 lines):
 1. Getting multiple agents to work together without getting stuck in loops or going off-topic took a lot of trial and error in how tasks get passed around.
